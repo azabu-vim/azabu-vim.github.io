@@ -1,0 +1,16 @@
+/* Reversible opening: remove this stylesheet link and the .lab-opening section
+   to restore Option D. No changes to existing hero or research content. */
+.lab-opening{position:relative;isolation:isolate;display:grid;place-items:center;overflow:hidden;min-height:540px;height:78vh;height:78svh;max-height:950px;background:#183537;color:#fff}
+.lab-opening-photo{position:absolute;inset:0;z-index:-2;background-image:url("campus-hero.svg");background-position:center 46%;background-size:cover;background-repeat:no-repeat;filter:saturate(.68);transform:scale(1.035)}
+.lab-opening::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,27,29,.24),rgba(10,27,29,.49) 50%,rgba(10,27,29,.39))}
+.lab-opening-center{display:flex;align-items:center;flex-direction:column;justify-content:center;gap:24px;padding:32px 20px 65px;text-align:center;width:100%}
+.lab-opening-logo{display:block;width:clamp(180px,26vw,330px);height:auto;aspect-ratio:1;filter:brightness(0) invert(1) drop-shadow(0 2px 12px rgba(0,0,0,.25));animation:lab-opening-reveal 1.6s cubic-bezier(.18,.76,.28,1) both}
+.lab-opening-wordmark{display:grid;gap:8px;color:white;font-size:11px;letter-spacing:.23em;font-weight:600;line-height:1.6;text-shadow:0 1px 8px #142526;animation:lab-opening-wordmark 1.1s .55s ease-out both}
+.lab-opening-wordmark span+span{font-size:10px;letter-spacing:.15em}
+.lab-opening-scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);display:flex;align-items:center;flex-direction:column;gap:9px;color:#fff;font-size:9px;font-weight:600;letter-spacing:.2em;padding:8px;text-shadow:0 1px 5px #142526}
+.lab-opening-scroll-line{display:block;width:1px;height:31px;background:rgba(255,255,255,.7);transform-origin:top;animation:lab-opening-line 2.1s 1s ease-in-out infinite}
+@keyframes lab-opening-reveal{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:scale(1)}}
+@keyframes lab-opening-wordmark{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes lab-opening-line{0%,100%{transform:scaleY(.5);opacity:.65}50%{transform:scaleY(1);opacity:1}}
+@media(max-width:800px){.lab-opening{height:72vh;height:72svh;min-height:380px;max-height:670px}.lab-opening-photo{background-position:70% center}.lab-opening-center{gap:20px;padding-bottom:48px}.lab-opening-logo{width:clamp(170px,49vw,250px)}.lab-opening-wordmark{font-size:10px;letter-spacing:.2em}.lab-opening-wordmark span+span{font-size:9px;letter-spacing:.12em}}
+@media(prefers-reduced-motion:reduce){.lab-opening-logo,.lab-opening-wordmark,.lab-opening-scroll-line{animation:none;opacity:1;transform:none}}
