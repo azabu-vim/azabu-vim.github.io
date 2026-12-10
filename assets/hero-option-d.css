@@ -1,0 +1,34 @@
+/* Option D — architectural editorial hero.
+   Removing the stylesheet link from index.html restores the previous design.
+   All existing photographs, text, slideshow and page content are retained. */
+.hero{background:#11262d;isolation:isolate}
+.hero .hero-copy .eyebrow{color:#d7e3e0;border-left:3px solid #528e83;padding-left:15px;line-height:1.65;letter-spacing:.15em}
+.hero .hero-copy h1{color:#fafbf9}
+.hero .hero-copy p{color:#eef3f1}
+.hero .btn{border-color:#b5cac5;color:#fafbf9}
+.hero .btn.primary{background:#f7f8f3;border-color:#f7f8f3;color:#163735}
+.hero .btn:hover{background:#b9d4c8;border-color:#b9d4c8;color:#173735}
+.hero .hero-art:after{background:linear-gradient(90deg,#11262d 0%,#11262dfa 22%,#11262de8 39%,#11262d8c 62%,#11262d38 100%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:#315f5b;opacity:.55;clip-path:polygon(100% 40%,100% 100%,63% 100%)}
+.hero .hero-controls{background:#173735c7;border-radius:6px}
+.hero .art-tag{background:#11262dd9;color:#f7f8f3}
+@media(min-width:801px){
+  .hero .hero-art img{filter:saturate(.55)}
+  .hero .hero-copy{padding-top:76px;padding-bottom:76px}
+  .hero .hero-art.hero-slideshow .hero-controls{z-index:3}
+  .hero:after{z-index:0}
+  .hero .hero-art:after{background:linear-gradient(90deg,#11262d 0%,#11262df7 25%,#11262de0 43%,#11262d66 70%,#11262d20 100%),linear-gradient(150deg,transparent 0 72%,#315f5b80 72% 100%)}
+}
+@media(max-width:800px){
+  .hero:before{content:"";position:absolute;z-index:0;pointer-events:none;top:0;right:0;width:100%;height:440px;background-image:linear-gradient(90deg,#11262d 0%,#11262df2 34%,#11262d9e 68%,#11262d52 100%),linear-gradient(0deg,#11262d 0%,transparent 50%),url("campus-hero.svg");background-repeat:no-repeat;background-size:cover;background-position:right top;filter:saturate(.42)}
+  .hero:after{clip-path:polygon(100% 20%,100% 72%,18% 72%);opacity:.40;z-index:0}
+  .hero .hero-copy{padding-top:46px;padding-bottom:18px}
+  .hero .hero-copy .eyebrow{padding-left:12px}
+  .hero .hero-copy h1{max-width:100%}
+  .hero .hero-art{z-index:2;margin-top:8px}
+  .hero .hero-art:after{background:linear-gradient(90deg,#11262d16,transparent 25%)}
+}
+@media(max-width:420px){
+  .hero:before{height:400px}
+  .hero .hero-copy{padding-top:40px}
+}
