@@ -1,0 +1,10 @@
+/* Industry partner links */
+.lab-partners{margin-top:34px;padding-top:24px;border-top:1px solid var(--line,#dbe5e8)}
+.lab-partners h3{margin:0 0 16px;font-size:21px;line-height:1.4;color:var(--navy)}
+.lab-partner-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),340px));gap:18px}
+.lab-partner{display:block;background:#fff;color:#173747;border:1px solid #dbe5e8;text-decoration:none;padding:14px;transition:border-color .2s}
+.lab-partner:hover,.lab-partner:focus-visible{border-color:#467984;text-decoration:none}
+.lab-partner img{display:block;width:100%;height:auto;aspect-ratio:350/90;object-fit:contain}
+.lab-partner-label{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 2px 0;font-size:12px;font-weight:600}
+.lab-partner-label span:last-child{flex:none;color:#467984}
+.lab-partners-full{margin-top:0;padding-top:0;border-top:0}
