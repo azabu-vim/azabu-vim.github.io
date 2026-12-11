@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azabu-vim.github.io/sitemap.xml
