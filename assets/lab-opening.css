@@ -15,3 +15,6 @@
 @keyframes lab-opening-line{0%,100%{transform:scaleY(.5);opacity:.65}50%{transform:scaleY(1);opacity:1}}
 @media(max-width:800px){.lab-opening{height:72vh;height:72svh;min-height:380px;max-height:670px}.lab-opening-photo{background-position:70% center}.lab-opening-center{gap:20px;padding-bottom:48px}.lab-opening-logo{width:clamp(170px,49vw,250px)}.lab-opening-wordmark{font-size:10px;letter-spacing:.2em}.lab-opening-wordmark span+span{font-size:9px;letter-spacing:.12em}}
 @media(prefers-reduced-motion:reduce){.lab-opening-logo,.lab-opening-wordmark,.lab-opening-scroll-line{animation:none;opacity:1;transform:none}}
+
+/* Same approved emblem, white presentation on dark background. */
+.lab-opening-logo{filter:brightness(0) invert(1)}
