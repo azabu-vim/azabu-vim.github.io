@@ -18,3 +18,8 @@
 
 /* Same approved emblem, white presentation on dark background. */
 .lab-opening-logo{filter:brightness(0) invert(1)}
+
+/* Larger opening wordmark, responsive to viewport and language. */
+.lab-opening-wordmark{font-size:clamp(14px,1.5vw,19px);letter-spacing:.19em;text-shadow:0 2px 9px #071323}
+.lab-opening-wordmark span+span{font-size:clamp(13px,1.35vw,17px);letter-spacing:.14em}
+@media(max-width:800px){.lab-opening-wordmark{font-size:14px}.lab-opening-wordmark span+span{font-size:13px;letter-spacing:.10em}}
